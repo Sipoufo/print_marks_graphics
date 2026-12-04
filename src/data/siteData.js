@@ -48,7 +48,7 @@ export const teamData = [
 
 export const contactConfig = {
   phone: '675 66 51 19 / 6 99 53 65 72',
-  email: 'contact@printmarksgraphics.cloud',
+  email: 'contact@printmarksgraphics.sarl',
   address:
     'Direction Générale : carrefour Biyem Assi, (face collège EBANDA)  Yaoundé, Cameroun',
   hours: 'Mon-Fri: 08h-18h, Sat: 08h-13h',
